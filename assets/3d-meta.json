@@ -1,0 +1,167 @@
+{
+ "theta": 70.0,
+ "hd": 1.5707,
+ "capH": 0.2968,
+ "products": {
+  "green-coenzima-q10": {
+   "cap": "#a13dec",
+   "body": "#2a1b4c"
+  },
+  "green-magnesio-bisglicinato": {
+   "cap": "#343fcc",
+   "body": "#1c1c41"
+  },
+  "green-5-magnesios-treonina": {
+   "cap": "#805d3d",
+   "body": "#281e1c"
+  },
+  "green-6-magnesios": {
+   "cap": "#cc7f35",
+   "body": "#651b15"
+  },
+  "green-cabelo-pele-unha": {
+   "cap": "#e83f87",
+   "body": "#4c1b1d"
+  },
+  "green-vitaminas-d3-k2": {
+   "cap": "#333aa2",
+   "body": "#1c2842"
+  },
+  "green-nac": {
+   "cap": "#f23433",
+   "body": "#5a1c1c"
+  },
+  "green-colageno-tipo-ii": {
+   "cap": "#37643d",
+   "body": "#18321f"
+  },
+  "supps-coenzima-q10": {
+   "cap": "#ebe157",
+   "body": "#1c1c1d"
+  },
+  "supps-nac": {
+   "cap": "#ebe157",
+   "body": "#1c1c1d"
+  },
+  "supps-magnesio-bisglicinato": {
+   "cap": "#ebe157",
+   "body": "#1c1c1d"
+  },
+  "supps-vitaminas-d3-k2": {
+   "cap": "#ebe157",
+   "body": "#1c1c1d"
+  },
+  "supps-cabelo-pele-unha": {
+   "cap": "#ebe157",
+   "body": "#1c1c1d"
+  },
+  "supps-5-magnesios-treonina": {
+   "cap": "#ebe157",
+   "body": "#1c1c1d"
+  },
+  "supps-colageno-tipo-ii": {
+   "cap": "#ebe157",
+   "body": "#1c1c1d"
+  },
+  "supps-6-magnesios": {
+   "cap": "#ebe157",
+   "body": "#1c1c1d"
+  },
+  "native-coenzima-q10": {
+   "cap": "#58795a",
+   "body": "#e9e9e9"
+  },
+  "native-cabelo-pele-unha": {
+   "cap": "#58795a",
+   "body": "#e9e9e9"
+  },
+  "native-vitaminas-d3-k2": {
+   "cap": "#58795a",
+   "body": "#e9e9e9"
+  },
+  "native-magnesio-bisglicinato": {
+   "cap": "#58795a",
+   "body": "#e9e9e9"
+  },
+  "native-colageno-tipo-ii": {
+   "cap": "#58795a",
+   "body": "#e9e9e9"
+  },
+  "native-6-magnesios": {
+   "cap": "#58795a",
+   "body": "#e9e9e9"
+  },
+  "native-5-magnesios-treonina": {
+   "cap": "#58795a",
+   "body": "#e9e9e9"
+  },
+  "native-nac": {
+   "cap": "#58795a",
+   "body": "#e9e9e9"
+  },
+  "le-coenzima-q10": {
+   "cap": "#313131",
+   "body": "#1c1c1c"
+  },
+  "le-nac": {
+   "cap": "#313131",
+   "body": "#1c1c1c"
+  },
+  "le-5-magnesios-treonina": {
+   "cap": "#313131",
+   "body": "#1c1c1c"
+  },
+  "le-6-magnesios": {
+   "cap": "#313131",
+   "body": "#1c1c1c"
+  },
+  "le-vitaminas-d3-k2": {
+   "cap": "#313131",
+   "body": "#1c1c1c"
+  },
+  "le-magnesio-bisglicinato": {
+   "cap": "#313131",
+   "body": "#1c1c1c"
+  },
+  "le-cabelo-pele-unha": {
+   "cap": "#313131",
+   "body": "#1c1c1c"
+  },
+  "le-colageno-tipo-ii": {
+   "cap": "#313131",
+   "body": "#1c1c1c"
+  },
+  "clinical-cabelo-pele-unha": {
+   "cap": "#b38842",
+   "body": "#e9e9e9"
+  },
+  "clinical-nac": {
+   "cap": "#b38842",
+   "body": "#e9e9e9"
+  },
+  "clinical-5-magnesios-treonina": {
+   "cap": "#b38842",
+   "body": "#e9e9e9"
+  },
+  "clinical-6-magnesios": {
+   "cap": "#b38842",
+   "body": "#e9e9e9"
+  },
+  "clinical-coenzima-q10": {
+   "cap": "#b38842",
+   "body": "#e9e9e9"
+  },
+  "clinical-magnesio-bisglicinato": {
+   "cap": "#b38842",
+   "body": "#e9e9e9"
+  },
+  "clinical-vitaminas-d3-k2": {
+   "cap": "#b38842",
+   "body": "#e9e9e9"
+  },
+  "clinical-colageno-tipo-ii": {
+   "cap": "#b38842",
+   "body": "#e9e9e9"
+  }
+ }
+}

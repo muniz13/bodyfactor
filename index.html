@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
-<link rel="preload" as="image" href="assets/logo-infinito.webp">
+<link rel="preload" as="image" href="assets/logo-bodyfactor.webp">
 </head>
 <body>
 <a class="skip" href="#hero">Ir para o conteúdo</a>
@@ -36,7 +36,7 @@
       <img src="assets/logo-wordmark.webp" alt="Body Factor" width="863" height="112" class="logo__word">
     </a>
     <nav class="nav" aria-label="Principal">
-      <a href="#historia">Nossa história</a>
+      <a href="#historia">Quem somos</a>
       <a href="#linhas">Linhas</a>
       <a href="#produtos">Produtos</a>
       <a href="#duvidas">Dúvidas</a>
@@ -46,39 +46,31 @@
 </header>
 
 <main>
-  <!-- HERO: infinito 3D com os potes em órbita -->
+  <!-- ABERTURA: o letreiro BODY FACTOR gira e vira o infinito (js/hero3d.js) -->
   <section class="hero" id="hero">
     <div class="arcs" aria-hidden="true"><i></i><i></i><i></i></div>
-    <div class="wrap hero__in">
-      <div class="hero__card">
-        <p class="eyebrow reveal">Body Factor · Wellness</p>
-        <h1 class="reveal">Uma marca,<br><em>infinitas rotinas.</em></h1>
-        <p class="lead reveal">Do Green ao Clinical Séries: cinco linhas e oito fórmulas que se estendem a cada rotina de bem-estar. Gire o pote e conheça cada uma.</p>
-        <div class="hero__ctas reveal">
-          <a class="btn btn--gold" href="#produtos">Conhecer os produtos</a>
-          <a class="btn btn--ghost" href="#historia">Nossa história</a>
-        </div>
-        <p class="hero__stat reveal"><span class="dot"></span> 5 linhas · 8 fórmulas · 40 produtos</p>
-      </div>
-      <div class="hero__stage" id="hero-stage">
-        <img class="hero__fallback" src="assets/logo-infinito.webp" alt="" width="524" height="238">
+    <div class="hero__stage" id="hero-stage">
+      <img class="hero__fallback" src="assets/logo-bodyfactor.webp" alt="" width="870" height="371">
+    </div>
+    <div class="wrap hero__card">
+      <h1 class="reveal">Uma marca, <em>infinitas rotinas.</em></h1>
+      <p class="lead reveal">Do Green ao Clinical Séries: cinco linhas e oito fórmulas que se estendem a cada rotina de bem-estar.</p>
+      <div class="hero__ctas reveal">
+        <a class="btn btn--gold" href="#linhas">Conhecer as 5 linhas</a>
+        <a class="btn btn--ghost" href="#historia">Quem somos</a>
       </div>
     </div>
-    <a class="hero__scroll" href="#historia" aria-label="Rolar para Nossa história"><span></span></a>
   </section>
 
-  <!-- NOSSA HISTÓRIA + pilares (textos provisórios: o cliente vai enviar) -->
+  <!-- QUEM SOMOS (texto enviado pelo cliente; os títulos dos blocos também são dele) -->
   <section class="section historia" id="historia">
     <div class="wrap">
-      <div class="historia__head">
-        <div class="reveal">
-          <p class="eyebrow">Quem somos</p>
-          <h2>Nossa<br><em>história.</em></h2>
-        </div>
-        <p class="muted reveal">Cinco linhas, oito fórmulas e uma só marca. Como o infinito do nosso símbolo, a Body Factor se estende sem perder a identidade.</p>
-      </div>
-      <div class="historia__inf" aria-hidden="true">
-        <svg viewBox="0 0 600 260">
+      <div class="qs">
+        <div class="qs__side">
+          <h2>Quem<br><em>somos</em></h2>
+          <p class="qs__tag">Body Factor® — A marca que marca.</p>
+          <div class="historia__inf" aria-hidden="true">
+            <svg viewBox="0 0 600 260">
           <defs>
             <linearGradient id="g-gold" x1="0" x2="1" y1="0" y2="1">
               <stop offset="0" stop-color="#fbe7a6"/><stop offset=".45" stop-color="#d9a43a"/><stop offset="1" stop-color="#8a5a12"/>
@@ -89,40 +81,60 @@
           <path id="inf-path" class="inf-line" d="M300,130 C360,50 520,40 520,130 C520,220 360,210 300,130 C240,50 80,40 80,130 C80,220 240,210 300,130"/>
           <circle id="inf-dot" r="5" cx="300" cy="130"/>
         </svg>
+          </div>
+        </div>
+        <div class="qs__txt">
+          <p class="qs__lead">A Body Factor nasceu de uma convicção: saúde, bem-estar e qualidade de vida não são tendências, são valores universais.</p>
+          <article class="cap">
+            <h3>Nossa história</h3>
+            <p>Com uma trajetória de <b>aproximadamente 15 anos</b>, construímos uma identidade genuína, fundamentada na autenticidade, na credibilidade, na inovação e, acima de tudo, no respeito às pessoas. Nossa essência nunca foi simplesmente desenvolver produtos, mas criar conexões, despertar sentimentos e fazer parte da vida de nossos consumidores.</p>
+            <p>Body Factor significa <b>Fator Corporal</b>. Um conceito que transcende a suplementação e compreende o ser humano em sua totalidade: corpo, mente, alimentação, ambiente, hábitos, performance e longevidade.</p>
+            <p>Somos uma marca de origem brasileira, <b>registrada no Brasil e também nos Estados Unidos da América</b>, consolidando nossa identidade internacional e nossa vocação para ultrapassar fronteiras.</p>
+          </article>
+          <article class="cap">
+            <h3>A marca que marca</h3>
+            <p>Carregamos em nosso DNA uma característica singular: uma extraordinária <b>elasticidade comercial</b>. Nossa identidade permite transitar naturalmente entre diferentes segmentos, categorias, gerações, culturas e estilos de vida, sem perder nossa essência.</p>
+            <p>Da suplementação à alimentação, das bebidas ao autocuidado, da performance esportiva ao bem-estar físico e mental, a Body Factor possui uma identidade multifacetada, capaz de expandir suas fronteiras sem comprometer sua autenticidade.</p>
+          </article>
+          <article class="cap">
+            <h3>Comunidade e pertencimento</h3>
+            <p>Nossa filosofia de <b>rejeição zero</b> traduz nossa vocação para sermos uma marca inclusiva, democrática, desejada e acessível, independentemente da idade, do gênero, da condição social ou do estilo de vida.</p>
+            <p>Temos um compromisso inegociável com a qualidade, a procedência, a excelência, a transparência e a responsabilidade em tudo aquilo que leva nossa assinatura. Entendemos que a confiança não se compra: conquista-se, preserva-se e fortalece-se diariamente.</p>
+            <p><b>Nossos consumidores são protagonistas da nossa história.</b> São eles que dão significado à nossa existência e nos inspiram a evoluir, inovar e superar expectativas.</p>
+          </article>
+          <article class="cap">
+            <h3>Sem fronteiras. Sem limites.</h3>
+            <p>Acreditamos que uma grande marca não se define pela quantidade de produtos que carrega, mas pela capacidade de preservar sua essência em cada novo segmento que ocupa.</p>
+            <p>Somos uma marca de essência universal, com visão global e uma identidade atemporal, preparada para conectar mercados, atravessar gerações e acompanhar as transformações da sociedade, sem jamais renunciar aos princípios que nos trouxeram até aqui.</p>
+            <p><b>O infinito</b>, presente em nossa identidade, simboliza a continuidade, a evolução e nossa capacidade ilimitada de transformar possibilidades em realidade.</p>
+          </article>
+        </div>
       </div>
-      <div class="pilares">
-        <article class="pilar pilar--main reveal">
-          <span class="pilar__n">01</span>
-          <h3>Nossa história</h3>
-          <p>A Body Factor reúne cinco linhas, cada uma com identidade própria, em torno das mesmas oito fórmulas. Em cada pote, a composição está declarada no rótulo para você entender o que está escolhendo.</p>
-        </article>
-        <article class="pilar reveal" style="--d:120ms">
-          <span class="pilar__n">02</span>
-          <h3>Comunidade e pertencimento</h3>
-          <p>Quem escolhe Body Factor faz parte de uma comunidade que cuida de si todos os dias. Cada linha é um jeito diferente de pertencer à mesma marca.</p>
-        </article>
-        <article class="pilar reveal" style="--d:240ms">
-          <span class="pilar__n">03</span>
-          <h3>A marca que marca</h3>
-          <p>Do suplemento ao universo do bem-estar: como o infinito, a Body Factor se estende para novas rotinas, sempre com a mesma assinatura.</p>
-        </article>
+    </div>
+    <div class="manifesto">
+      <div class="wrap">
+        <p class="manifesto__q reveal">Não queremos apenas estar presentes na vida das pessoas. <em>Queremos fazer a diferença nela.</em></p>
+        <ul class="somos">
+          <li class="reveal">Somos autênticos.</li>
+          <li class="reveal" style="--d:140ms">Somos multifacetados.</li>
+          <li class="reveal" style="--d:280ms">Somos essência.</li>
+          <li class="reveal" style="--d:420ms">Somos Body Factor.</li>
+        </ul>
+        <div class="assina reveal">
+          <img src="assets/logo-bodyfactor.webp" alt="Body Factor" width="870" height="371" loading="lazy">
+          <p><b>A marca que marca. Sem fronteiras. Sem limites.</b><br>Brazil &amp; United States of America.</p>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- LINHAS -->
   <section class="section linhas" id="linhas">
-    <div class="arcs arcs--low" aria-hidden="true"><i></i><i></i></div>
-    <div class="wrap">
-      <div class="split reveal">
-        <div>
-          <p class="eyebrow">As linhas</p>
-          <h2>Cinco linhas.<br><em>Uma marca.</em></h2>
-        </div>
-        <p class="muted">As mesmas oito fórmulas em cinco identidades diferentes. Escolha uma linha para ver os produtos dela.</p>
-      </div>
-      <div class="lcards" id="linhas-grid"><!-- via JS --></div>
+    <div class="wrap linhas__head reveal">
+      <h2>Cinco linhas. <em>Uma marca.</em></h2>
+      <p class="muted">As mesmas oito fórmulas em cinco identidades diferentes. Escolha a sua.</p>
     </div>
+    <div class="lshow" id="linhas-grid"><!-- via JS --></div>
   </section>
 
   <!-- VITRINE -->
@@ -221,7 +233,7 @@
     </div>
     <div>
       <h4>Navegação</h4>
-      <a href="#historia">Nossa história</a>
+      <a href="#historia">Quem somos</a>
       <a href="#produtos">Produtos</a>
       <a href="#duvidas">Perguntas frequentes</a>
       <a data-link="instagram" href="#" hidden>Instagram</a>

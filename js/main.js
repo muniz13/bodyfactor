@@ -80,15 +80,32 @@ if (reduced) hideLoader();
 addEventListener("load", () => setTimeout(hideLoader, 350));
 setTimeout(hideLoader, 2600);                       // nunca segura o site
 
-/* ---------- cards das linhas ---------- */
-$("#linhas-grid").innerHTML = LINE_IDS.map((id, n) => `
-  <a class="lcard reveal" style="--c:${LINES[id].color};--d:${n * 90}ms" data-go="${id}" href="#produtos">
-    <span class="lcard__glow" aria-hidden="true"></span>
-    <img src="assets/produtos/${id}-coenzima-q10.webp" alt="" width="480" height="923" loading="lazy">
-    <b>${esc(LINES[id].name)}</b>
-    <span class="lcard__desc">${esc(LINES[id].desc)}</span>
-    <span class="lcard__go">8 fórmulas <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+/* ---------- as 5 linhas: painéis que se abrem ---------- */
+const lshow = $("#linhas-grid");
+const TRIO = ["magnesio-bisglicinato", "coenzima-q10", "vitaminas-d3-k2"];   // potes de cada painel (o do meio fica à frente)
+lshow.innerHTML = LINE_IDS.map(id => `
+  <a class="lp" style="--c:${LINES[id].color}" data-go="${id}" href="#produtos">
+    <span class="lp__jars" aria-hidden="true">${TRIO.map(f => `<img src="assets/produtos/${id}-${f}.webp" alt="" width="480" height="923" loading="lazy">`).join("")}</span>
+    <span class="lp__txt">
+      <b>${esc(LINES[id].name)}</b>
+      <span class="lp__more"><span>${esc(LINES[id].desc)}</span><span class="lp__go">Ver as 8 fórmulas <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+    </span>
   </a>`).join("");
+{
+  const panels = $$(".lp", lshow);
+  let on = 0, paused = false, seen = false;
+  const open = k => { on = k; panels.forEach((p, i) => p.classList.toggle("is-on", i === k)); };
+  open(0);
+  panels.forEach((p, k) => {
+    p.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") { paused = true; open(k); } });
+    p.addEventListener("focus", () => { paused = true; open(k); });
+  });
+  lshow.addEventListener("pointerleave", () => { paused = lshow.contains(document.activeElement); });
+  lshow.addEventListener("focusout", () => { paused = false; });
+  new IntersectionObserver(es => { seen = es[0].isIntersecting; }, { threshold: .35 }).observe(lshow);
+  // passa de linha em linha sozinho até a pessoa escolher uma
+  if (!reduced) setInterval(() => { if (seen && !paused && !document.hidden) open((on + 1) % panels.length); }, 3200);
+}
 
 /* ---------- vitrine: linha × fórmula ---------- */
 const section = $("#produtos");
@@ -195,18 +212,18 @@ const io = new IntersectionObserver(es => es.forEach(en => {
 }), { threshold: 0.12 });
 $$(".reveal").forEach(el => io.observe(el));
 
-/* ---------- Nossa história: o infinito se desenha com a rolagem ---------- */
-const hist = $(".historia");
-const path = $("#inf-path"), dot = $("#inf-dot"), pillars = $$(".pilar");
+/* ---------- Quem somos: o infinito se desenha com a rolagem ---------- */
+const hist = $(".qs__txt");
+const path = $("#inf-path"), dot = $("#inf-dot"), caps = $$(".cap");
 if (hist && path) {
   const len = path.getTotalLength();
   path.style.strokeDasharray = len;
   let prog = reduced ? 1 : 0, loop = 0, lastT = performance.now();
   const measure = () => {
     const r = hist.getBoundingClientRect();
-    const p = (innerHeight * .85 - r.top) / (r.height * .7);
+    const p = (innerHeight * .6 - r.top) / r.height;
     prog = reduced ? 1 : Math.min(1, Math.max(0, p));
-    pillars.forEach((el, k) => el.classList.toggle("is-lit", prog > .18 + k * .26));
+    caps.forEach(el => el.classList.toggle("is-lit", reduced || el.getBoundingClientRect().top < innerHeight * .72));
   };
   addEventListener("scroll", measure, { passive: true });
   addEventListener("resize", measure);
